@@ -1,0 +1,11 @@
+# Ignore virtual environments
+env/
+venv/
+
+# Ignore large datasets
+*.txt
+*.csv
+
+# Ignore compiled binaries
+*.pyd
+*.dll
